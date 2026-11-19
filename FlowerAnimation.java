@@ -122,7 +122,7 @@ class DrawingCanvas extends Canvas { //2 - drawing class canvas (2/3)
 
         drawTreeHouse(g);
 
-        drawFlowerTree(g);Flower
+        drawFlowerTree(g);
 
 
 
